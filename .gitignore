@@ -1,0 +1,18 @@
+# Virtual env
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database
+backend/fitness.db
+
+# Temp files
+*.mp4
+*.mov
+*.avi
+*.tmp
+
+# OS
+.DS_Store
